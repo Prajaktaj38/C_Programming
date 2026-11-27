@@ -1,6 +1,6 @@
 
 /*
-// Assignment 5_2: Accept the number from Electricity unitsconsumed and calculate the total bill using 
+// Assignment 6_1: Accept the number from Electricity unitsconsumed and calculate the total bill using 
     the following slab-wise rates. Each slab rate is applies only to units within that slab.
 
     units consumed      Rate

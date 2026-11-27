@@ -1,6 +1,6 @@
 
 /*
-// Assignment 5_3:Calculate shopping discount
+// Assignment 6_3:Calculate shopping discount
     Accept the total purchase amount and calculate the final payble ammount after applying the following discount.
     Negative purchase amounts are invalid.
 

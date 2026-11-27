@@ -1,6 +1,6 @@
 
 /*
-// Assignment 5_2 : Check the addmission eligibility
+// Assignment 6_2 : Check the addmission eligibility
     A student is eligible for admission if the student's marks are at least 60 and age is atlist 17 years.
     Accept both values and determine eligibility. Negative age or marks, outside 0-100 must be treated as invalid input.
 
