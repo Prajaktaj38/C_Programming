@@ -1,5 +1,5 @@
 /*
-// Assignment 30_3: Write a program which accepts N numbers from user and display all such elements which are 
+// Assignment 28_5: Write a program which accepts N numbers from user and display all such elements which are 
     multiple of 11.
 
     Input : 

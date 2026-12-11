@@ -1,5 +1,5 @@
 /*
-// Assignment 30_1: Write a program which accepts N numbers from user and returns summation of even elements and odd elements.
+// Assignment 28_1: Write a program which accepts N numbers from user and returns summation of even elements and odd elements.
 
     Input : 
          N:  6 

@@ -1,5 +1,5 @@
 /*
-// Assignment 30_3: Write a program which accepts N numbers from user and display all such elements which are even and divisible by 5.
+// Assignment 28_3: Write a program which accepts N numbers from user and display all such elements which are even and divisible by 5.
 
     Input : 
          N:  6 
